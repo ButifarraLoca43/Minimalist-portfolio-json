@@ -1,0 +1,144 @@
+{
+  "basics": {
+    "name": "Vicent Ventura Ninot",
+    "label": "Estudiante de Ingeniería Informática en la UJI",
+    "image": "/sentits.jpeg",
+    "email": "vicentventura2005@gmail.com",
+    "phone": "+34 644 28 28 02",
+    "url": "https://github.com/ButifarraLoca43",
+    "summary": "Soy Vicent Ventura Ninot, alumno de Ingeniería Informática en la UJI. Actualmente desarrollo proyectos de aplicaciones móviles, aunque también puedo hacer otro tipo de proyectos de software, y me interesa crear soluciones simples y minimalistas.",
+    "location": {
+      "address": "Almazora, Castellón",
+      "postalCode": "12550",
+      "city": "Castellón",
+      "countryCode": "ES",
+      "region": "Comunidad Valenciana"
+    },
+    "profiles": [
+      {
+        "network": "LinkedIn",
+        "username": "vicent-ventura",
+        "url": "https://www.linkedin.com/in/vicent-ventura-ninot-993a442b6/"
+      },
+      {
+        "network": "GitHub",
+        "username": "ButifarraLoca43",
+        "url": "https://github.com/ButifarraLoca43"
+      }
+    ]
+  },
+  "work": [],
+  "volunteer": [],
+  "education": [
+    {
+      "institution": "Universitat Jaume I (UJI)",
+      "url": "https://www.uji.es/",
+      "area": "Ingeniería Informática",
+      "studyType": "Bachelor",
+      "startDate": "2023-09-07",
+      "endDate": "",
+      "score": "",
+      "courses": [
+        "Programación Avanzada",
+        "Desarrollo Web",
+        "Bases de Datos",
+        "Sistemas Operativos"
+      ]
+    },
+    {
+      "institution": "Cambridge University Press & Assessment",
+      "url": "minimalist-portfolio-json/StatementOfResult.pdf",
+      "area": "Inglés nivel C1",
+      "studyType": "Título",
+      "startDate": "2024-09-07",
+      "endDate": "2025-08-22",
+      "score": "",
+      "courses": [
+        "Programación Avanzada",
+        "Desarrollo Web",
+        "Bases de Datos",
+        "Sistemas Operativos"
+      ]
+    }
+  ],
+  "awards": [],
+  "certificates": [],
+  "publications": [],
+  "skills": [
+    {
+      "name": "Desarrollo de aplicaciones con Flutter",
+      "level": "Intermedio",
+      "keywords": [
+        "HTML",
+        "CSS",
+        "JavaScript",
+        "Tailwind CSS",
+        "React",
+        "Astro"
+      ]
+    },
+    {
+      "name": "Programación a bajo nivel con C y ensamblador",
+      "level": "Intermedio",
+      "keywords": [
+        "Python",
+        "Java",
+        "C++"
+      ]
+    }
+  ],
+  "languages": [
+    {
+      "language": "Español",
+      "fluency": "Nativo"
+    },
+    {
+      "language": "Valenciano",
+      "fluency": "Nativo"
+    },
+    {
+      "language": "Inglés",
+      "fluency": "C1"
+    }
+  ],
+  "interests": [
+    {
+      "name": "Tecnología",
+      "keywords": [
+        "Desarrollo de aplicaciones",
+        "Diseño minimalista",
+        "Open Source"
+      ]
+    }
+  ],
+  "references": [],
+  "projects": [
+  {
+    "name": "English C1 App",
+    "startDate": "2025-08-01",
+    "endDate": "",
+    "isActive": true,
+    "description": "Aplicación móvil desarrollada con Flutter y Firebase para practicar y mejorar el inglés para nivel C1.",
+    "highlights": [
+      "Herramientas de Firebase",
+      "Dart",
+      "Uso del framework de Flutter"
+    ],
+    "url": "https://github.com/ButifarraLoca43/english-c1-app"
+  },
+  {
+    "name": "Recomendador de Canciones",
+    "startDate": "2023-09-01",
+    "endDate": "2023-12-01",
+    "isActive": false,
+    "description": "Sistema de recomendación musical basado en algoritmos de Machine Learning (KNN y KMeans) implementado en lenguaje Java.",
+    "highlights": [
+      "Java",
+      "Uso del framework de JavaFX para la interfaz",
+      "Nivel Avanzado"
+    ],
+    "url": "https://github.com/MrJokyJokUJI/Practica1_EI1017"
+  }
+]
+
+}
